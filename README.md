@@ -34,7 +34,7 @@ O `main.py` executa um fluxo interativo no terminal em quatro etapas:
 Requer **Python 3.8+** (usa apenas a biblioteca padrão, sem dependências externas).
 
 ```bash
-git clone [<https://github.com/rodolfozion1719/Gym-Company>]
+git clone <https://github.com/rodolfozion1719/Gym-Company>
 cd GymCompanion
 python main.py
 ```
